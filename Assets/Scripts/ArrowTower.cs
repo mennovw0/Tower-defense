@@ -4,7 +4,7 @@ public class ArrowTower : Tower
 {
     protected override void Attack(Transform target)
     {
-        target.name = "Wonka";
+        target = GameObject.FindGameObjectWithTag("Enemy").transform;
     }
 
 }
